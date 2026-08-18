@@ -1,4 +1,4 @@
-# FUNCOES-EM-DADOS-(curso-de-POWER-BI)
+# AULA 2 FUNCOES-EM-DADOS-(curso-de-POWER-BI)
 Funções de dados em detalhes
 Na área de analise de dados há um leque de funções que podem ser explorada, tendo leves diferenças.
 
